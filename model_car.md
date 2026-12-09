@@ -156,5 +156,5 @@ dans les conditions réelles.
 
 ## Reproductibility
 - Git commit (git_sha) : 3b4f551cbb98d5b360a28e22d5149809848fe262
-- MLflow run_id : N/A (non utilisé dans ce chapitre)
+- MLflow run_id : 1cc8a7432bb44f97a0cc7d94eaac7cbb
 - Dataset hash : N/A (non utilisé dans ce chapitre)
